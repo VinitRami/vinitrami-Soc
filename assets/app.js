@@ -385,6 +385,7 @@ var WORLD = {"step":1,"lat0":84,"lat1":-78,"cols":360,"rows":162,"names":["Green
     },
     projects: function () {
       table([['<span class="g">phishhawk</span>', 'live phishing triage · <a href="https://phishhawk.vinitrami.co.in" target="_blank" rel="noopener noreferrer">phishhawk.vinitrami.co.in</a>'],
+             ['<span class="g">linkeye</span>', 'link checker for scam texts · <a href="https://linkeye.vinitrami.co.in" target="_blank" rel="noopener noreferrer">linkeye.vinitrami.co.in</a>'],
              ['<span class="g">intelpulse</span>', 'threat-intel verdicts · <a href="https://vinitrami-soc.github.io/intelpulse/" target="_blank" rel="noopener noreferrer">demo</a> · <a href="https://github.com/vinitrami-Soc/intelpulse" target="_blank" rel="noopener noreferrer">github</a>'],
              ['<span class="g">owltriage</span>', 'offline log triage · <a href="https://github.com/vinitrami-Soc/owltriage" target="_blank" rel="noopener noreferrer">github</a>']], 'tags');
     },
@@ -474,7 +475,7 @@ var WORLD = {"step":1,"lat0":84,"lat1":-78,"cols":360,"rows":162,"names":["Green
       ['Lesson', 'My first real research', 'Data that did not behave, and documentation to a university standard']] },
     UK: { lat: 51.0, lon: -0.9, label: 'Portsmouth, London', title: 'United Kingdom', sub: 'Portsmouth and London, 2025 to now', items: [
       ['2025 - 2026', 'MSc Cyber Security and Forensic IT', 'University of Portsmouth, awarded with Merit'],
-      ['2026', 'PhishHawk, IntelPulse, OwlTriage', 'My dissertation became a live app, then two more tools'],
+      ['2026', 'PhishHawk, LinkEye, IntelPulse, OwlTriage', 'My dissertation became a live app, then three more tools'],
       ['2025 - 2026', 'Mock court hearing, AWS events', 'Cyber Security Leaders Summit, Birmingham'],
       ['Now', 'Based in London', 'Open to cybersecurity analyst and intern roles']] }
   };
