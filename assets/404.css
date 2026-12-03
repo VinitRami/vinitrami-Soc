@@ -1,0 +1,20 @@
+/* The 404 page: the portfolio's colours and type, nothing else. */
+@font-face { font-family: "Instrument Sans"; src: url("/assets/fonts/InstrumentSans-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("/assets/fonts/InstrumentSans-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url("/assets/fonts/GeistMono-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
+:root { --bg: #0A0C11; --ink: #EDF1F7; --mut: #9AA4B4; --accent: #5B9CFF; --accent-ink: #06101F; --accent-hover: #79AFFF; }
+@media (prefers-color-scheme: light) {
+  :root { --bg: #F3F5F9; --ink: #0E1420; --mut: #475163; --accent: #1F63D6; --accent-ink: #FFFFFF; --accent-hover: #1A54B8; }
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Instrument Sans", system-ui, sans-serif; font-size: 16.5px; line-height: 1.55; -webkit-font-smoothing: antialiased; display: grid; place-items: center; padding: 24px 16px; }
+main { width: 100%; max-width: 560px; }
+.code { margin: 0 0 14px; font-family: "Geist Mono", ui-monospace, monospace; font-size: 14px; color: var(--accent); }
+h1 { margin: 0 0 12px; font-size: clamp(30px, 7vw, 44px); line-height: 1.1; letter-spacing: -.02em; }
+p { margin: 0 0 28px; color: var(--mut); }
+.btn { display: inline-flex; align-items: center; height: 46px; padding: 0 20px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 15.5px; text-decoration: none; transition: background .2s; }
+.btn:hover { background: var(--accent-hover); }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
