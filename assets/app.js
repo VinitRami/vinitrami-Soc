@@ -109,7 +109,7 @@ var WORLD = {"step":1,"lat0":84,"lat1":-78,"cols":360,"rows":162,"names":["Green
     if (reduce) return; var t0 = null;
     requestAnimationFrame(function tick(ts) { if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / ms), e = 1 - Math.pow(1 - p, 3); el.textContent = fmt(to * e); if (p < 1) requestAnimationFrame(tick); });
   }
-  var count = $('#count'); countUp(count, 81.4, function (v) { return v.toFixed(1) + '%'; }, 1400);
+  var count = $('#count'); countUp(count, 82.5, function (v) { return v.toFixed(1) + '%'; }, 1400);
   if ('IntersectionObserver' in window) {
     var seen = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (!e.isIntersecting) return; seen.unobserve(e.target);
