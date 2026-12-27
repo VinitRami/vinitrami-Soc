@@ -14,6 +14,7 @@ domain (`/_vercel/insights/`), with no cookies.
 | --- | --- | --- |
 | **PhishHawk** | Phishing triage engine for reported emails, built from the MSc dissertation | [Live app](https://phishhawk.vinitrami.co.in) · [Source](https://github.com/vinitrami-Soc/phishhawk) |
 | **LinkEye** | Shows where a link, scam text or QR code really leads, hop by hop, with a plain-English verdict | [Live site](https://linkeye.vinitrami.co.in) · [Source](https://github.com/VinitRami/LinkEye) |
+| **Have I Been Cooked?** | Reads a browser cookie on your own device and says if losing it could put your account at risk | [Live site](https://cooked.vinitrami.co.in) · [Source](https://github.com/VinitRami/have-i-been-cooked) |
 | **IntelPulse** | Threat-intelligence correlation and SOC triage workbench | [Live demo](https://vinitrami-soc.github.io/intelpulse/) · [Source](https://github.com/vinitrami-Soc/intelpulse) |
 | **OwlTriage** | Offline log triage for Linux, web and Windows logs, with ATT&CK-mapped YAML rules | [Source](https://github.com/vinitrami-Soc/owltriage) |
 
